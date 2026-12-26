@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="505" height="102" viewBox="0 0 505 102" role="img" aria-labelledby="title desc"><title id="title">EMAIL</title><desc id="desc">zims.code@gmail.com; click to connect.</desc>
+ <defs><radialGradient id="orb"><stop stop-color="#553474"/><stop offset="1" stop-color="#1C0D32"/></radialGradient><style>text{font-family:ui-monospace,'DejaVu Sans Mono',monospace}.signal{animation:signal 4s ease-in-out infinite}@keyframes signal{0%,100%{opacity:.45}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.signal{animation:none!important}}</style></defs>
+ <path d="M12 3H493L502 12V90L493 99H12L3 90V12Z" fill="#170E29" stroke="#FFA6C1" stroke-width="1.5"/>
+ <path d="M12 11H36M469 91H493" stroke="#FFA6C1" stroke-width="2.5"/>
+ <circle cx="59" cy="51" r="36" fill="url(#orb)" stroke="#FFA6C1"/><circle class="signal" cx="59" cy="51" r="41" stroke="#FFA6C1" stroke-dasharray="2 7" fill="none"/>
+ <g transform="translate(59 51)"><g fill="none" stroke="#FFA6C1" stroke-width="2"><rect x="-23" y="-15" width="46" height="30" rx="4"/><path d="M-21-13L0 3 21-13M-21 13l12-14M21 13L9-1"/></g></g>
+ <text x="112" y="37" font-size="12" letter-spacing="2" fill="#FFA6C1">EMAIL</text>
+ <text x="112" y="65" font-size="21" font-weight="bold" fill="#FFF2DF">zims.code@gmail.com</text>
+ <path d="M467 23h14v14m0-14-17 17" stroke="#FFA6C1" stroke-width="2.2" stroke-linecap="square" fill="none"/>
+ </svg>

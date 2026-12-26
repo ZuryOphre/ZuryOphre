@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="505" height="138" viewBox="44 105 505 138" role="img" aria-labelledby="title desc"><title id="title">M&amp;M Propiedades</title><desc id="desc">Client project. Real-estate website. Open website.</desc><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10091E"/><stop offset=".5" stop-color="#211037"/><stop offset="1" stop-color="#0C0818"/></linearGradient>
+<radialGradient id="purple"><stop stop-color="#9A3DD0" stop-opacity=".46"/><stop offset="1" stop-color="#43116C" stop-opacity="0"/></radialGradient>
+<radialGradient id="ruby"><stop stop-color="#D84068" stop-opacity=".35"/><stop offset="1" stop-color="#741A45" stop-opacity="0"/></radialGradient>
+<radialGradient id="jade"><stop stop-color="#258F82" stop-opacity=".46"/><stop offset="1" stop-color="#126856" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb"><stop stop-color="#5F337D"/><stop offset=".72" stop-color="#291743"/><stop offset="1" stop-color="#140A25"/></radialGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#ead7ff" opacity=".034" stroke-width=".7"/></pattern>
+<style>
+text{font-family:ui-monospace,'DejaVu Sans Mono',monospace}
+.twinkle{animation:twinkle 5.5s ease-in-out infinite}
+.pulse{animation:pulse 5s ease-in-out infinite}
+.bob{animation:bob 4s ease-in-out infinite}
+.dash{animation:dash 8s linear infinite}
+.glow{animation:glow 7s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.18}50%{opacity:.75}}
+@keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes dash{to{stroke-dashoffset:-64}}
+@keyframes glow{0%,100%{opacity:.35}50%{opacity:.8}}
+@media(prefers-reduced-motion:reduce){.twinkle,.pulse,.bob,.dash,.glow{animation:none!important}}
+</style></defs>
+<path d="M57 108H536L546 118V230L536 240H57L47 230V118Z" stroke="#D7B66D" stroke-width="1.35" fill="#160E27" opacity="1"/><g class="bob" style="animation-delay:-0.6s"><circle cx="101" cy="175" r="42" fill="url(#orb)" stroke="#D7B66D"/><circle cx="101" cy="175" r="45" stroke="#D7B66D" opacity=".6" fill="none" stroke-dasharray="2 7" class="dash"/><g transform="translate(101 175)" fill="none" stroke="#D7B66D" stroke-width="2"><path d="M-35 20V-14L-9-36l27 22v34zM18 20v-9l15-13 13 13v9zM-16 20V0h14v20M-25-13h9v9h-9zM6-13h8v9H6z"/></g></g><text x="158" y="131" font-size="11" fill="#D7B66D" font-weight="normal" text-anchor="start" letter-spacing="1">01 / CLIENT SITE</text><text x="158" y="156" font-size="22" fill="#FFF2DF" font-weight="bold" text-anchor="start" letter-spacing="0">M&amp;M Propiedades</text><text x="158" y="180" font-size="14" fill="#E8C5FF" font-weight="normal" text-anchor="start" letter-spacing="0">Real-estate website</text><text x="158" y="202" font-size="13" fill="#B9AAD0" font-weight="normal" text-anchor="start" letter-spacing="0">Next.js · Supabase</text><path d="M165 217l4 4-4 4-4-4Z" fill="#D7B66D"/><text x="177" y="225" font-size="10" fill="#D7B66D" font-weight="normal" text-anchor="start" letter-spacing="0.65">CLIENT PROJECT</text><g stroke="#D7B66D" fill="none" opacity=".92" stroke-width="1.6" stroke-linecap="square"><path d="M519 124h12v12m0-12-13 13"/></g><rect x="48" y="109" width="497" height="130" fill="url(#scan)" pointer-events="none" rx="8"/></svg>

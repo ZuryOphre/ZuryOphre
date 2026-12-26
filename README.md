@@ -1,118 +1,78 @@
-<h1 align="center">👋 Hi, I'm <span style="color: #ff5733;">Zury Martinez</span></h1>
-
-<h3 align="center">Senior Backend Developer · Java & C# Specialist · 8+ Years of Experience</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-8%2B%20Years-blue" />
-  <img src="https://img.shields.io/badge/Focus-Backend%20Architecture-green" />
-  <img src="https://img.shields.io/badge/Specialization-Java%20%7C%20C%23-orange" />
+  <img src="./assets/astral-header.svg" width="100%" alt="ZIMS Code · Astral Arcade. Zury Martínez, Software Developer. Backend and game development. Building systems. Creating worlds." />
 </p>
 
----
+# Zury Martínez · ZIMS Code
 
-<h3 align="center">✨ About Me</h3>
-
-<p align="center">Software Engineer with 8+ years of experience building robust, scalable backend syste
-ms. My core expertise lies in <strong>Java with Spring Boot</strong> and <strong>C#</strong>, with 7 of
- those years focused on backend architecture, API design, and enterprise-grade solutions. I've worked a
-cross consulting, cybersecurity, and freelance environments — delivering systems where reliability and
-security are non-negotiable. Currently building something new. Outside of code: photography and violin.
-</p>
-
----
-
-<h3 align="center">💼 Experience</h3>
+Independent software developer based in Valdivia, Chile. I focus on backend architecture, application development and creative web experiences. I bring together software engineering, game development and an artistic perspective.
 
 <p align="center">
-  <strong>Stegmaier</strong> — Consultant specializing in cybersecurity and security compliance law<br>
-  Backend development for security-critical applications, building systems that meet strict regulatory
-and compliance standards.
+  <img src="./assets/astral-genesis.svg" width="100%" alt="Genesis character archive: backend and game development, Oracle Next Education and Alura Latam training, violin and photography." />
 </p>
 
+I learned programming through curiosity and games, later trained in Java backend through Oracle Next Education and Alura Latam, and continue exploring how engineering and creativity can work together.
+
+## Technology loadout
+
 <p align="center">
-  <strong>Freelance</strong> — Full-Stack & Backend Development<br>
-  Designed and delivered end-to-end solutions for diverse clients, from API architectures to complete w
-eb applications.
+  <img src="./assets/astral-inventory.svg" width="100%" alt="Technologies: Java, Spring Boot, C#, Rust, TypeScript, React, Next.js, Tailwind CSS, PostgreSQL, SQLite, Docker, Git, Godot, Unity, Unreal Engine and C++." />
+</p>
+
+- **Backend:** Java, Spring Boot, C#, Rust
+- **Frontend:** TypeScript, React, Next.js, Tailwind CSS
+- **Data and tools:** PostgreSQL, SQLite, Docker, Git
+- **Game development:** Godot, Unity, Unreal Engine, C++
+
+## Forge · Selected projects
+
+<p align="center">
+  <img src="./assets/astral-forge-heading.svg" width="100%" alt="Forge: project constellation. Select a project below." />
 </p>
 
 <p align="center">
-  <em>Currently founding a startup — details coming soon.</em>
+  <a href="https://marcelamanriquezpropiedades.com"><img src="./assets/astral-project-mm.svg" width="49%" alt="M&amp;M Propiedades, visit the client website" /></a>
+  <a href="https://materia-austral.netlify.app/"><img src="./assets/astral-project-materia.svg" width="49%" alt="Materia Austral, open published catalogue demo" /></a>
+</p>
+<p align="center">
+  <a href="#zims-business"><img src="./assets/astral-project-business.svg" width="49%" alt="ZIMS Business, read project details below" /></a>
+  <a href="#zims-universe"><img src="./assets/astral-project-universe.svg" width="49%" alt="ZIMS Universe, read project details below" /></a>
 </p>
 
----
+### M&M Propiedades
 
-<h3 align="center">🎓 Education & Certifications</h3>
+Real-estate client website. [Visit the website](https://marcelamanriquezpropiedades.com).
+
+### Materia Austral
+
+An interactive craft-beer catalogue, concept design inspired by southern Chile. [Live demo](https://materia-austral.netlify.app/) · [Source repository](https://github.com/ZuryOphre/materia-austral-beer-catalog).
+
+### ZIMS Business
+
+In development. A free desktop POS and inventory system designed for small businesses. Built with Rust and SQLite.
+
+### ZIMS Universe
+
+In development. An immersive cosmic portfolio connecting technology and art, built with Next.js and Three.js.
+
+## Contact · Transmission
 
 <p align="center">
-  <strong>Oracle Next Education</strong> & <strong>Alura Latam</strong> — Full-Stack Development Certif
-ication<br>
-  Continuous learning through Platzi, Udemy, and Alura Latam
+  <img src="./assets/astral-transmission-heading.svg" width="100%" alt="Open a channel. Available for development, collaboration and freelance opportunities." />
 </p>
-
----
-
-<h3 align="center">🛠️ Tech Stack</h3>
-
-<h4 align="center">Backend — Primary Focus</h4>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,csharp,python,nodejs,express" />
-  </a>
+  <a href="https://github.com/ZuryOphre"><img src="./assets/astral-contact-github.svg" width="49%" alt="Open ZuryOphre on GitHub" /></a>
+  <a href="https://www.linkedin.com/in/zury-martinez/"><img src="./assets/astral-contact-linkedin.svg" width="49%" alt="Connect with Zury Martínez on LinkedIn" /></a>
 </p>
-
-<h4 align="center">Frontend</h4>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,flutter" />
-  </a>
+  <a href="https://zimscode.dev/"><img src="./assets/astral-contact-website.svg" width="49%" alt="Visit the ZIMS Code portfolio website" /></a>
+  <a href="mailto:zims.code@gmail.com"><img src="./assets/astral-contact-email.svg" width="49%" alt="Email ZIMS Code" /></a>
 </p>
-
-<h4 align="center">Styling & UI</h4>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=tailwind,sass,bootstrap" />
-  </a>
-</p>
-
-<h4 align="center">Databases</h4>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-  </a>
-</p>
-
-<h4 align="center">Tools & Platform</h4>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma" />
-  </a>
-</p>
-
----
-
-<h3 align="center">🎯 What I Bring</h3>
-
-<ul>
-  <li>:gear: Backend architecture & API design with Java Spring Boot and C#</li>
-  <li>:lock: Experience building for cybersecurity and compliance-critical environments</li>
-  <li>:rocket: Scalable, production-grade systems — not prototypes</li>
-  <li>:computer: Full-stack capability with deep backend specialization</li>
-</ul>
-
----
-
-<h3 align="center">🤝 Connect with Me</h3>
 
 <p align="center">
-  <a href="https://www.discordapp.com/users/zuryophre">
-    <img src="https://skillicons.dev/icons?i=discord" />
-  </a>
-  <a href="https://www.linkedin.com/in/zury-martinez/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
+  <a href="https://github.com/ZuryOphre">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/zury-martinez/">LinkedIn</a> ·
+  <a href="https://zimscode.dev/">Portfolio</a> ·
+  <a href="mailto:zims.code@gmail.com">Email</a>
 </p>
 
----
-
-<p align="center"><em>Open to collaboration, consulting, and interesting conversations. Let's build som
-ething meaningful.</em></p>
+<p align="center"><sub>Designed as a self-contained, animated SVG profile · ZIMS Code</sub></p>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="505" height="102" viewBox="0 0 505 102" role="img" aria-labelledby="title desc"><title id="title">PORTFOLIO</title><desc id="desc">zimscode.dev; click to connect.</desc>
+ <defs><radialGradient id="orb"><stop stop-color="#553474"/><stop offset="1" stop-color="#1C0D32"/></radialGradient><style>text{font-family:ui-monospace,'DejaVu Sans Mono',monospace}.signal{animation:signal 4s ease-in-out infinite}@keyframes signal{0%,100%{opacity:.45}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.signal{animation:none!important}}</style></defs>
+ <path d="M12 3H493L502 12V90L493 99H12L3 90V12Z" fill="#170E29" stroke="#BA8DF2" stroke-width="1.5"/>
+ <path d="M12 11H36M469 91H493" stroke="#BA8DF2" stroke-width="2.5"/>
+ <circle cx="59" cy="51" r="36" fill="url(#orb)" stroke="#BA8DF2"/><circle class="signal" cx="59" cy="51" r="41" stroke="#BA8DF2" stroke-dasharray="2 7" fill="none"/>
+ <g transform="translate(59 51)"><g fill="none" stroke="#BA8DF2" stroke-width="2"><circle r="20"/><ellipse rx="8" ry="20"/><path d="M-20 0H20M-16-12H16M-16 12H16"/></g></g>
+ <text x="112" y="37" font-size="12" letter-spacing="2" fill="#BA8DF2">PORTFOLIO</text>
+ <text x="112" y="65" font-size="21" font-weight="bold" fill="#FFF2DF">zimscode.dev</text>
+ <path d="M467 23h14v14m0-14-17 17" stroke="#BA8DF2" stroke-width="2.2" stroke-linecap="square" fill="none"/>
+ </svg>
